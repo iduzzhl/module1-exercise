@@ -4,7 +4,7 @@ A personal portfolio website showcasing the professional background, experience,
 
 ## Live URL
 
-> [placeholder URL]
+> https://iduzzhl.github.io/module1-exercise/
 
 ## Table of Contents
 
